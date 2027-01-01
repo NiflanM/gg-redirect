@@ -50,7 +50,7 @@ dev_dependencies:
 
 flutter_launcher_icons:
   ios: true
-  android: false
+  android: true
   image_path: "Assets/Images/app_icon.png"
   remove_alpha_ios: true
 

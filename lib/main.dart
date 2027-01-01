@@ -41,11 +41,6 @@ class MovedScreen extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              const Text(
-                'We have a new app',
-                textAlign: TextAlign.center,
-                style: TextStyle(fontSize: 26, fontWeight: FontWeight.bold),
-              ),
               const SizedBox(height: 12),
               const Text(
                 'This app is no longer supported. Download the new Good Guys app to continue booking.',
