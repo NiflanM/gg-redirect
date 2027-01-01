@@ -3,7 +3,7 @@ workflows:
     name: Old app redirect
     instance_type: mac_mini_m2
     integrations:
-      app_store_connect: YOUR_API_KEY_NAME
+      app_store_connect: GoodGuys ASC Key
     environment:
       flutter: stable
       xcode: latest
